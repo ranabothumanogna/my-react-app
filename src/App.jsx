@@ -1,15 +1,11 @@
-import Navbar from './Navbar';
-import Content from './Content';
-import Footer from './Footer';
+import FirstComponent from './FirstComponent';
 
-function MainPage() {
+function App() {
   return (
     <div>
-      <Navbar />
-      <Content />
-      <Footer />
+      <FirstComponent />
     </div>
   );
 }
 
-export default MainPage;
+export default App;
